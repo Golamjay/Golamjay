@@ -40,6 +40,14 @@ and slowly turning ideas into something real and valuable.
 [![My Skills](https://skillicons.dev/icons?i=c,py,html,css,git,github,blender,clion,powershell,postgres)](https://skillicons.dev)
 </div>
 
+<div align="center">
+  
+## `</Support Me>` 
+  <a href="https://www.buymeacoffee.com/jaygolam" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" >
+  </a>
+</div>
+
 #  `</GitHub Stats>`
 <table>
   <tr>
